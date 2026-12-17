@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "build": "esbuild src/main.tsx --bundle --loader:.tsx=tsx --loader:.ts=ts --outfile=dist/assets/app.js --sourcemap",
-    "dev": "npm run build -- --watch"
+    "dev": "npm run build -- --watch",
+    "start": "npm run build && python3 -m uvicorn app:app --host 127.0.0.1 --port 8080"
   },
   "keywords": [],
   "author": "",
